@@ -1,3 +1,13 @@
+
+# 2019-04-11 (Lektion)
+#Vad har jag gjort?
+idag har jag färdigställ inloggningssystemet, det är nu möjligt att skapa ett konto, logga in och logga ut, alla sidorna skyddas genom att inte tillåta personer utan en session att gå vidare via url. Jag har även påbörjat memegalleriet med funktionen som laddar upp bilder, det saknas fortfarande delar såsom att man skall kunna lika och kommentera på bilderna men det funkar att ladda upp. (Obs, bilder kan ännu inte visas.)
+ 
+#Vilka problem hade jag?
+Hade stora problem med Queryn som skulle lägga till bildens sökväg i databasen, fick ett felmeddelande jag inte hade haft tidigare, "no such bind_param" eller liknande. Löste sig genom att felsöka med byebug. 
+#Vad ska jag göra nästa gång?
+Färdigställa gallerifunktionen förhoppningsvis. 
+
 # 2019-04-04 (Lektion)
 #Vad har jag gjort?
 Idag har jag färdigställt inloggningssystemet i grova drag, det krävs fortfarande arbete med de olika sessionsvariablerna som kommer behöva skapas för senare delar. 
