@@ -1,4 +1,13 @@
 
+# 2019-04-25 (Lektion)
+#Vad har jag gjort?
+Idag har jag påbörjat memesystemet, det går nu att lägga upp memes med tre olika taggar (en bild kan ha flera taggar, en tagg kan ha flera bilder... många till många relation), jag har även påbörjat att implementera funktion att kunna ta bort sina egna memes. 
+
+#Vilka problem hade jag?
+Inga större problem idag, mindre problem med syntax och att jag inte är uppmärksam i vilket format informationen kommer till mig. 
+#Vad ska jag göra nästa gång?
+De kommande gångerna ska jag förhoppningsvis färdigställa hela projektet, det innebär att jag måste bygga ett simpelt söksystem efter memetaggar samt färdigställa funktionen att ta bort memes. 
+
 # 2019-04-11 (Lektion)
 #Vad har jag gjort?
 idag har jag färdigställ inloggningssystemet, det är nu möjligt att skapa ett konto, logga in och logga ut, alla sidorna skyddas genom att inte tillåta personer utan en session att gå vidare via url. Jag har även påbörjat memegalleriet med funktionen som laddar upp bilder, det saknas fortfarande delar såsom att man skall kunna lika och kommentera på bilderna men det funkar att ladda upp. (Obs, bilder kan ännu inte visas.)
