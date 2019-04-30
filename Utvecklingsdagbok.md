@@ -1,3 +1,11 @@
+# 2019-04-30 (privat)
+#Vad har jag gjort?
+Idag har jag färdigställt hela systemet, det är nu möjligt att logga in, logga ut, skapa ett konto, browsa top notch memes, lägga upp memes med tre olika taggar, ta bort memes, söka efter specifika memes baserat på taggarna. Det är även möjligt att lägga till nya egna taggar. 
+#Vilka problem hade jag?
+Massor av problem... det största var nog att jag inte är säker på i vilket format information kommer in i SQL injection querys eller i allmänhet. SÅ fick många problem relaterade till det. 
+#Vad ska jag göra nästa gång?¨
+Färdigställa projektet helt och hållet för inlämning!
+OBS! Jag gjorde en commit dagen innan denna men glömde skriva dagboken, den dagens arbete är inräknat här. 
 
 # 2019-04-25 (Lektion)
 #Vad har jag gjort?
