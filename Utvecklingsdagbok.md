@@ -1,3 +1,11 @@
+# 2019-05-02 (Lektion)
+#Vad har jag gjort?
+Idag har jag färdigställ ALLT, inklusive alla diagram och projektbeskrivningen. Det innebär att söksystemet nu fungerar helt och hållet. 
+#Vilka problem hade jag?
+Inga större problem, det största jag hade var att jag råkat glömma ta bort en bit av kod som jag tog bort i andra dokument. 
+#Vad ska jag göra nästa gång?
+Ingen nästa gång! =P
+
 # 2019-04-30 (privat)
 #Vad har jag gjort?
 Idag har jag färdigställt hela systemet, det är nu möjligt att logga in, logga ut, skapa ett konto, browsa top notch memes, lägga upp memes med tre olika taggar, ta bort memes, söka efter specifika memes baserat på taggarna. Det är även möjligt att lägga till nya egna taggar. 
