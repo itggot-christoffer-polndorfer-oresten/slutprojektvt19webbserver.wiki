@@ -1,3 +1,11 @@
+# 2019-05-09(lektion)
+#Vad har jag gjort?
+Det var en till gång.... Idag har jag installerat git, yard och påbörjat dokumentationen av projektet.  
+#Vilka problem hade jag?
+Inga större problem. Nytt dokumentationsätt som man inte är van vid. 
+#Vad ska jag göra nästa gång?
+Färdigställa dokumentationen! och möjligtvis fixa validering på ALLA routes. 
+
 # 2019-05-02 (Lektion)
 #Vad har jag gjort?
 Idag har jag färdigställ ALLT, inklusive alla diagram och projektbeskrivningen. Det innebär att söksystemet nu fungerar helt och hållet. 
