@@ -1,3 +1,11 @@
+# 2019-05-16 (Lektion)
+#Vad har jag gjort?
+Idag har jag färdigställ valideringen av all userinput, jag har även skrivit nya funktioner i min modell.rb som krävde ny yardoc dokumentering. 
+#Vilka problem hade jag?
+Inga större problem. Mindre stavfel och feltryck som gjorde att grejer går och dör lite då och då. 
+#Vad ska jag göra nästa gång?
+Uppdatera CRUD-funktionaliteten på min sida. Man skall kunna redigera sitt användarnamn och kanske lösenord!
+
 # 2019-05-09(lektion)
 #Vad har jag gjort?
 Det var en till gång.... Idag har jag installerat git, yard och påbörjat dokumentationen av projektet.  
