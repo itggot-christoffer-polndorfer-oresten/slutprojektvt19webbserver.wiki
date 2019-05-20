@@ -1,3 +1,11 @@
+# 2019-05-20 (Privat)
+#Vad har jag gjort?
+ Idag har jag färdigställt alla CRUD funktioner, det går nu att skapa, ta bort och redigera ens profil. 
+#Vilka problem hade jag?
+Hade lite större problem med BCrypt, troligtvis då jag bara gjort slarvfel tidigare och att jag inte riktigt höll koll på vilka variabler som var vilka.
+#Vad ska jag göra nästa gång?
+Det är förhoppningsvis inte någon nästa gång!
+
 # 2019-05-16 (Lektion)
 #Vad har jag gjort?
 Idag har jag färdigställ valideringen av all userinput, jag har även skrivit nya funktioner i min modell.rb som krävde ny yardoc dokumentering. 
@@ -6,7 +14,7 @@ Inga större problem. Mindre stavfel och feltryck som gjorde att grejer går och
 #Vad ska jag göra nästa gång?
 Uppdatera CRUD-funktionaliteten på min sida. Man skall kunna redigera sitt användarnamn och kanske lösenord!
 
-# 2019-05-09(lektion)
+# 2019-05-09(Lektion)
 #Vad har jag gjort?
 Det var en till gång.... Idag har jag installerat git, yard och påbörjat dokumentationen av projektet.  
 #Vilka problem hade jag?
@@ -22,7 +30,7 @@ Inga större problem, det största jag hade var att jag råkat glömma ta bort e
 #Vad ska jag göra nästa gång?
 Ingen nästa gång! =P
 
-# 2019-04-30 (privat)
+# 2019-04-30 (Privat)
 #Vad har jag gjort?
 Idag har jag färdigställt hela systemet, det är nu möjligt att logga in, logga ut, skapa ett konto, browsa top notch memes, lägga upp memes med tre olika taggar, ta bort memes, söka efter specifika memes baserat på taggarna. Det är även möjligt att lägga till nya egna taggar. 
 #Vilka problem hade jag?
